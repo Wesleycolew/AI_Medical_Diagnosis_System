@@ -1,0 +1,3 @@
+age,blood_pressure,cholesterol,heart_rate,glucose,diagnosis
+45,120,200,80,90,Healthy
+52,140,240,85,95,Diabetes
